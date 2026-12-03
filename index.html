@@ -71,7 +71,6 @@
       width: 100%;
     }
 
-    /* Clean Logo without BG shadow or glow */
     .balvatika-logo-svg {
       height: 56px;
       max-width: 260px;
@@ -279,6 +278,13 @@
       letter-spacing: 0.4px;
     }
 
+    .hero-city-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
     .hero-city-name {
       font-family: 'Barber Chop', 'Luckiest Guy', 'Fredoka', sans-serif;
       font-size: 23px;
@@ -286,6 +292,14 @@
       color: #FACC15;
       line-height: 1.15;
       letter-spacing: 0.6px;
+    }
+
+    .hero-estd-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.3px;
     }
 
     .hero-session {
@@ -777,70 +791,296 @@
       }
     }
 
-    /* ================= CAMPUS LOCATION CARD ================= */
-    .location-card {
-      margin: 14px 16px 20px;
+    /* ================= SCHOOL TIMINGS SECTION ================= */
+    .timings-section {
+      padding: 20px 0 18px;
       background: var(--white);
-      border: 1px solid var(--border-light);
-      border-radius: 14px;
-      padding: 14px;
     }
 
-    .loc-header {
+    .timings-header-row {
+      padding: 0 16px;
+      margin-bottom: 14px;
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
+      justify-content: space-between;
+      gap: 10px;
     }
 
-    .loc-header h3 {
+    .section-script-heading {
+      font-family: 'Pacifico', cursive, sans-serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--navy-blue);
+      letter-spacing: 0.3px;
+      line-height: 1.2;
+    }
+
+    .right-header-logo {
+      height: 44px;
+      width: auto;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .season-full-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .season-full-bleed-banner {
+      position: relative;
+      width: 100%;
+      height: 155px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px 16px;
+      overflow: hidden;
+    }
+
+    .season-full-bleed-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(15, 23, 42, 0.78) 0%,
+        rgba(15, 23, 42, 0.48) 60%,
+        rgba(15, 23, 42, 0.25) 100%
+      );
+      z-index: 1;
+    }
+
+    .summer-banner {
+      background-image: url('https://plain-apac-prod-public.komododecks.com/202612/03/pYgH6YIuilU7bNjLZRvi/image.jpg');
+    }
+
+    .winter-banner {
+      background-image: url('https://plain-apac-prod-public.komododecks.com/202612/03/7DZqWgagrySPp4C4GrK6/image.jpg');
+    }
+
+    .season-title-styled {
+      position: relative;
+      z-index: 2;
+      font-family: 'Pacifico', cursive, sans-serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: #FFFFFF;
+      letter-spacing: 0.4px;
+      line-height: 1.2;
+    }
+
+    .season-time-value {
+      position: relative;
+      z-index: 2;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: 0.3px;
+    }
+
+    /* ================= FEE STRUCTURES: HEADING + LOGO ON WHITE ABOVE IMAGE ================= */
+    .fee-top-white-bar {
+      background: #FFFFFF;
+      padding: 20px 16px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .fee-structure-heading {
+      font-family: 'Pacifico', cursive, sans-serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--navy-blue);
+      letter-spacing: 0.3px;
+      line-height: 1.2;
+    }
+
+    /* ================= FEE ITEMS & INCLUDED NOTE OVER IMAGE (NO RECTANGLE) ================= */
+    .fee-image-items-area {
+      position: relative;
+      width: 100%;
+      padding: 20px 16px 22px;
+      background-image:
+        linear-gradient(
+          180deg,
+          rgba(15, 23, 42, 0.78) 0%,
+          rgba(15, 23, 42, 0.72) 50%,
+          rgba(15, 23, 42, 0.84) 100%
+        ),
+        url('https://plain-apac-prod-public.komododecks.com/202612/03/SOs9cx7acvGSNMkAccX1/image.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: #FFFFFF;
+    }
+
+    .fee-list-free {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      padding: 0;
+    }
+
+    .fee-item-free {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      padding: 0;
+    }
+
+    .fee-num-gold {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #FACC15;
+      min-width: 18px;
+    }
+
+    .fee-icon-gold {
+      width: 22px;
+      height: 22px;
+      color: #FACC15;
+      background: transparent;
+      border: none;
+      flex-shrink: 0;
+    }
+
+    .fee-pipe-gold {
+      color: #FACC15;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .fee-label-text {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.3;
+    }
+
+    .fee-included-note {
+      margin-top: 18px;
       font-size: 14px;
       font-weight: 800;
+      color: #FACC15;
+      letter-spacing: 0.2px;
+      line-height: 1.4;
+      background: transparent;
+      border: none;
+      padding: 0;
     }
 
-    .loc-badge {
-      font-size: 10px;
+    /* ================= BLUE SECTION: LOGO + CONTACTS + FACILITIES + EMAIL + FOOTER ================= */
+    .blue-footer-section {
+      background: linear-gradient(180deg, #0F2942 0%, #172554 100%);
+      color: #FFFFFF;
+      padding: 22px 16px 20px;
+    }
+
+    .blue-section-logo-wrap {
+      display: flex;
+      justify-content: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .blue-section-logo-wrap svg {
+      height: 46px;
+      width: auto;
+      display: block;
+    }
+
+    .blue-sub-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-top: 14px;
+      margin-bottom: 10px;
+      letter-spacing: 0.2px;
+    }
+
+    .blue-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
       font-weight: 700;
-      background: #DCFCE7;
-      color: #15803D;
-      padding: 3px 8px;
-      border-radius: 20px;
+      color: #FFFFFF;
+      margin-bottom: 10px;
     }
 
-    .loc-address {
-      font-size: 12px;
-      color: var(--sub-text);
-      line-height: 1.45;
+    .blue-contact-item a {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .blue-contact-icon {
+      width: 20px;
+      height: 20px;
+      color: #FFFFFF;
+      background: transparent;
+      border: none;
+      flex-shrink: 0;
+    }
+
+    .blue-facilities-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
       margin-bottom: 12px;
     }
 
-    .loc-btns {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
+    .blue-facility-line {
+      font-size: 13px;
+      font-weight: 600;
+      color: #FFFFFF;
+      line-height: 1.4;
     }
 
-    .btn-outline {
-      border: 1.5px solid var(--brand-green);
-      color: var(--brand-green);
-      background: var(--white);
-      padding: 9px;
-      border-radius: 8px;
-      font-size: 12px;
+    .blue-email-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
       font-weight: 700;
-      text-align: center;
+      color: #FFFFFF;
+      margin-top: 10px;
+      margin-bottom: 18px;
+      word-break: break-word;
+    }
+
+    .blue-email-line a {
+      color: #FFFFFF;
       text-decoration: none;
     }
 
-    .btn-solid {
-      background: var(--brand-green);
-      color: var(--white);
-      padding: 9px;
-      border-radius: 8px;
+    .blue-copyright-block {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 14px;
+      text-align: center;
       font-size: 12px;
       font-weight: 700;
-      text-align: center;
-      text-decoration: none;
+      color: #FFFFFF;
+      line-height: 1.65;
+    }
+
+    .narrow-link-text {
+      color: #FACC15;
+      text-decoration: underline;
+      font-weight: 800;
     }
 
     /* ================= FLOATING ACTION BUTTONS ================= */
@@ -913,50 +1153,278 @@
       border-radius: 3px;
     }
 
-    /* ================= DYNAMIC PLAYGROUND / CLASS PANEL MODAL ================= */
-    .modal-overlay {
+    /* ================= DEDICATED APPLY FORM PANEL (FULL SCREEN ALAG PANEL) ================= */
+    .apply-panel-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.62);
+      background: #F8FAFC;
+      z-index: 300;
       display: none;
-      align-items: flex-end;
-      justify-content: center;
-      z-index: 200;
-    }
-
-    .modal-overlay.open {
-      display: flex;
-    }
-
-    .dynamic-panel-sheet {
-      background: #FCFBF7;
-      width: 100%;
-      max-width: 480px;
-      max-height: 92vh;
       overflow-y: auto;
-      border-radius: 22px 22px 0 0;
-      padding: 18px 16px 28px;
-      animation: slideUp 0.24s ease;
     }
 
-    @keyframes slideUp {
-      from { transform: translateY(100%); }
-      to { transform: translateY(0); }
+    .apply-panel-overlay.open {
+      display: block;
+      animation: panelFadeIn 0.22s ease;
     }
 
-    .panel-top-bar {
+    @keyframes panelFadeIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .apply-panel-container {
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: #FFFFFF;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
       display: flex;
-      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .apply-hero-banner {
+      position: relative;
+      width: 100%;
+      height: 225px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px 16px 18px;
+      overflow: hidden;
+    }
+
+    .apply-hero-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(15, 23, 42, 0.68) 0%,
+        rgba(15, 23, 42, 0.38) 52%,
+        rgba(15, 23, 42, 0.78) 100%
+      );
+      z-index: 1;
+    }
+
+    .apply-banner-top-row {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
       justify-content: space-between;
       gap: 10px;
+    }
+
+    .apply-back-btn {
+      background: rgba(255, 255, 255, 0.92);
+      color: #0F172A;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .apply-close-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #0F172A;
+      border: none;
+      font-size: 20px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .apply-banner-heading-box {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    .apply-banner-kicker {
+      display: inline-block;
+      background: var(--brand-yellow);
+      color: #0F172A;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 4px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .apply-banner-title {
+      font-family: 'Komika Axis', 'Fredoka', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.2;
+      letter-spacing: 0.4px;
+    }
+
+    .apply-banner-sub {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-yellow);
+      margin-top: 3px;
+    }
+
+    .apply-logo-section {
+      padding: 16px 16px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #FFFFFF;
+      border-bottom: 1px solid #F1F5F9;
+    }
+
+    .apply-logo-section svg {
+      height: 54px;
+      width: auto;
+      display: block;
+    }
+
+    .apply-logo-caption {
+      font-size: 11px;
+      font-weight: 700;
+      color: #475467;
+      margin-top: 2px;
+    }
+
+    .apply-form-body {
+      padding: 18px 16px 24px;
+      flex: 1;
+      background: #FFFFFF;
+    }
+
+    .apply-form-card {
+      background: #F8FAFC;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 16px 14px;
+    }
+
+    .apply-form-section-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--dark-blue);
+      margin-bottom: 10px;
+    }
+
+    .class-monthly-fee-banner {
+      background: #0F2942;
+      color: #FACC15;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .class-monthly-fee-banner span:first-child {
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .form-field-group {
       margin-bottom: 12px;
     }
 
-    .panel-works-heading {
-      font-size: 17px;
+    .form-field-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #1E293B;
+      margin-bottom: 5px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1.5px solid #CBD5E1;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      color: #0F172A;
+      background: #FFFFFF;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--dark-blue);
+    }
+
+    .submit-now-btn {
+      width: 100%;
+      margin-top: 16px;
+      background: #0F2942;
+      color: #FACC15;
+      border: 2px solid #FACC15;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
       font-weight: 800;
-      color: var(--dark-blue);
-      line-height: 1.3;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(15, 41, 66, 0.25);
+      transition: transform 0.15s ease;
+    }
+
+    .submit-now-btn:active {
+      transform: scale(0.98);
+    }
+
+    .submit-now-badge {
+      background: #FACC15;
+      color: #0F2942;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .apply-panel-footer {
+      background: #0F2942;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 14px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      margin-top: auto;
+    }
+
+    .apply-panel-footer span {
+      color: #FACC15;
     }
 
     .close-modal {
@@ -970,216 +1438,6 @@
       font-weight: 700;
       cursor: pointer;
       flex-shrink: 0;
-    }
-
-    /* 3 Feature Icons at Top: 24 x 7 Fan, Water Purify, Handle With Care */
-    .panel-feature-icons {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 14px;
-      text-align: center;
-    }
-
-    .panel-feat-item {
-      background: #FFFFFF;
-      border: 1px solid #E5E7EB;
-      border-radius: 12px;
-      padding: 10px 6px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-    }
-
-    .panel-feat-item svg {
-      width: 22px;
-      height: 22px;
-      color: var(--brand-blue);
-    }
-
-    .panel-feat-item span {
-      font-size: 11px;
-      font-weight: 800;
-      color: var(--dark-blue);
-      line-height: 1.2;
-    }
-
-    /* Class Background Image Banner inside Panel */
-    .panel-class-bg-banner {
-      width: 100%;
-      height: 165px;
-      border-radius: 14px;
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      position: relative;
-      overflow: hidden;
-      margin-bottom: 16px;
-      border: 1.5px solid #D6D3D1;
-      display: flex;
-      align-items: flex-end;
-      padding: 10px 12px;
-    }
-
-    .panel-class-bg-banner::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(15, 23, 42, 0.08) 0%, rgba(15, 23, 42, 0.65) 100%);
-      pointer-events: none;
-    }
-
-    .panel-banner-caption {
-      position: relative;
-      z-index: 2;
-      color: #FFFFFF;
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    /* Stepper 1 — 2 — 3 matching reference image */
-    .stepper-row {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-      margin: 4px 0 16px;
-      padding-left: 2px;
-    }
-
-    .step-circle {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 15px;
-      font-weight: 800;
-      background: #F1ECE1;
-      color: #334155;
-      transition: all 0.2s ease;
-      flex-shrink: 0;
-    }
-
-    .step-circle.active {
-      background: #C98E2C;
-      color: #0F172A;
-    }
-
-    .step-circle.done {
-      background: #E7DEC8;
-      color: #15803D;
-    }
-
-    .step-connector {
-      width: 34px;
-      height: 1.5px;
-      background: #E2DDD2;
-      margin: 0 6px;
-      flex-shrink: 0;
-    }
-
-    .step-connector.active {
-      background: #C98E2C;
-    }
-
-    .step-card-box {
-      background: #FFFFFF;
-      border: 1px solid #E5E7EB;
-      border-radius: 16px;
-      padding: 16px 14px;
-    }
-
-    .step-heading {
-      font-size: 16px;
-      font-weight: 800;
-      color: var(--dark-blue);
-      margin-bottom: 12px;
-    }
-
-    .form-field-group {
-      margin-bottom: 11px;
-    }
-
-    .form-field-group label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      color: #334155;
-      margin-bottom: 4px;
-    }
-
-    .form-input {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 10px;
-      border: 1.5px solid #CBD5E1;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 13px;
-      color: #0F172A;
-      background: #FFFFFF;
-    }
-
-    .form-input:focus {
-      outline: none;
-      border-color: var(--brand-blue);
-    }
-
-    .panel-btn-row {
-      display: flex;
-      gap: 8px;
-      margin-top: 14px;
-    }
-
-    .panel-btn-primary {
-      flex: 1;
-      background: var(--brand-green);
-      color: #FFFFFF;
-      border: none;
-      padding: 11px 14px;
-      border-radius: 10px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 13.5px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .panel-btn-wa {
-      flex: 1;
-      background: var(--whatsapp-green);
-      color: #FFFFFF;
-      border: none;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 13.5px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .panel-btn-secondary {
-      background: #E2E8F0;
-      color: #0F172A;
-      border: none;
-      padding: 11px 14px;
-      border-radius: 10px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .summary-preview-box {
-      background: #F8FAFC;
-      border: 1px dashed #94A3B8;
-      border-radius: 12px;
-      padding: 12px;
-      font-size: 12.5px;
-      color: #1E293B;
-      line-height: 1.55;
-      margin-bottom: 12px;
     }
   </style>
 </head>
@@ -1216,7 +1474,7 @@
       <span class="brand-tagline">Playgroup • Nursery • LKG • UKG | Saharsa</span>
     </a>
 
-    <a href="https://wa.me/918252820115?text=Hello%20Balvatika%20School%20Saharsa,%20I%20want%20admission%20details." class="icon-btn" aria-label="Parent Profile & Enquiry">
+    <a href="https://wa.me/919296018331?text=Hello%20Balvatika%20School%20Saharsa,%20I%20want%20admission%20details." class="icon-btn" aria-label="Parent Profile & Enquiry">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
         <circle cx="12" cy="7" r="4"/>
@@ -1249,11 +1507,12 @@
           <li><a href="#" onclick="closeDrawer()">Home</a></li>
           <li><a href="#classes-section" onclick="closeDrawer()">Classes (Playgroup – UKG)</a></li>
           <li><a href="#about-us-section" onclick="closeDrawer()">About Us</a></li>
-          <li><a href="#campus-location" onclick="closeDrawer()">Saharsa Campus Location</a></li>
-          <li><a href="https://wa.me/918252820115?text=Namaste%20Balvatika%20School,%20mujhe%20admission%20details%20chahiye." onclick="closeDrawer()">Admission Enquiry</a></li>
+          <li><a href="#timings-section" onclick="closeDrawer()">School Timings</a></li>
+          <li><a href="#fee-structures-section" onclick="closeDrawer()">Fee Structures</a></li>
+          <li><a href="#blue-footer-section" onclick="closeDrawer()">Contact &amp; Facilities</a></li>
         </ul>
       </div>
-      <a href="tel:+918252820115" class="btn-solid">Call School Office</a>
+      <a href="tel:+919431654506" class="btn-solid" style="display:block;background:#15803D;color:#fff;padding:10px;border-radius:8px;font-size:12px;font-weight:700;text-align:center;text-decoration:none;">Call School Office</a>
     </div>
   </div>
 
@@ -1267,7 +1526,10 @@
 
         <h1 class="hero-title">
           <span class="hero-school-name">Balvatika Pre School ,</span>
-          <span class="hero-city-name">Saharsa</span>
+          <span class="hero-city-row">
+            <span class="hero-city-name">Saharsa</span>
+            <span class="hero-estd-text">Estd :- 2026</span>
+          </span>
         </h1>
         <p class="hero-session">Academic Session 2026–27</p>
         <p class="hero-session-desc">
@@ -1335,26 +1597,26 @@
 
         <div class="adm-right">
           <span class="seats-text">Limited Seats in Saharsa</span>
-          <a href="https://wa.me/918252820115?text=Namaste%20Balvatika%20School%20Saharsa,%20mujhe%20admission%20ke%20liye%20enroll%20karna%20hai." class="enroll-cta">ENROLL NOW</a>
+          <a href="https://wa.me/919296018331?text=Namaste%20Balvatika%20School%20Saharsa,%20mujhe%20admission%20ke%20liye%20enroll%20karna%20hai." class="enroll-cta">ENROLL NOW</a>
         </div>
       </div>
 
       <div class="program-tags">
-        <div class="prog-tag" onclick="openDynamicClassPanel('playgroup')">
+        <div class="prog-tag" onclick="openApplyClassPanel('playgroup')">
           <span>Playgroup</span>
-          <small>Age 2–3 Yrs</small>
+          <small>₹1000 / Mo</small>
         </div>
-        <div class="prog-tag" onclick="openDynamicClassPanel('nursery')">
+        <div class="prog-tag" onclick="openApplyClassPanel('nursery')">
           <span>Nursery</span>
-          <small>Age 3–4 Yrs</small>
+          <small>₹1100 / Mo</small>
         </div>
-        <div class="prog-tag" onclick="openDynamicClassPanel('lkg')">
+        <div class="prog-tag" onclick="openApplyClassPanel('lkg')">
           <span>LKG</span>
-          <small>Age 4–5 Yrs</small>
+          <small>₹1200 / Mo</small>
         </div>
-        <div class="prog-tag" onclick="openDynamicClassPanel('ukg')">
+        <div class="prog-tag" onclick="openApplyClassPanel('ukg')">
           <span>UKG</span>
-          <small>Age 5–6 Yrs</small>
+          <small>₹1300 / Mo</small>
         </div>
       </div>
     </div>
@@ -1365,7 +1627,7 @@
     <div class="class-heading-block">
       <h2 class="section-heading-main">
         Select Your Child's Class
-        <span class="section-heading-sub">to explore our curriculum</span>
+        <span class="section-heading-sub">to explore our curriculum &amp; monthly fee</span>
       </h2>
       <div class="heading-heart-divider" aria-hidden="true">
         <span class="divider-line"></span>
@@ -1375,7 +1637,7 @@
     </div>
 
     <div class="class-grid-4">
-      <div class="class-card class-card-playgroup" onclick="openDynamicClassPanel('playgroup')">
+      <div class="class-card class-card-playgroup" onclick="openApplyClassPanel('playgroup')">
         <div class="class-avatar-box">
           <svg width="38" height="38" viewBox="0 0 64 64" fill="none">
             <path d="M12 46l14-20 14 20"/>
@@ -1385,10 +1647,10 @@
           </svg>
         </div>
         <div class="class-name">Playgroup</div>
-        <div class="class-age">2 – 3 Years</div>
+        <div class="class-age">2 – 3 Years • ₹1000/mo</div>
       </div>
 
-      <div class="class-card class-card-nursery" onclick="openDynamicClassPanel('nursery')">
+      <div class="class-card class-card-nursery" onclick="openApplyClassPanel('nursery')">
         <div class="class-avatar-box">
           <svg width="38" height="38" viewBox="0 0 64 64" fill="none">
             <circle cx="32" cy="20" r="10" fill="#FDBA74" stroke="#0F2942" stroke-width="2.5"/>
@@ -1398,10 +1660,10 @@
           </svg>
         </div>
         <div class="class-name">Nursery</div>
-        <div class="class-age">3 – 4 Years</div>
+        <div class="class-age">3 – 4 Years • ₹1100/mo</div>
       </div>
 
-      <div class="class-card class-card-lkg" onclick="openDynamicClassPanel('lkg')">
+      <div class="class-card class-card-lkg" onclick="openApplyClassPanel('lkg')">
         <div class="class-avatar-box">
           <svg width="38" height="38" viewBox="0 0 64 64" fill="none">
             <rect x="14" y="14" width="36" height="36" rx="8" fill="#FEF08A" stroke="#EAB308" stroke-width="3"/>
@@ -1409,17 +1671,17 @@
           </svg>
         </div>
         <div class="class-name">LKG</div>
-        <div class="class-age">4 – 5 Years</div>
+        <div class="class-age">4 – 5 Years • ₹1200/mo</div>
       </div>
 
-      <div class="class-card class-card-ukg" onclick="openDynamicClassPanel('ukg')">
+      <div class="class-card class-card-ukg" onclick="openApplyClassPanel('ukg')">
         <div class="class-avatar-box">
           <svg width="38" height="38" viewBox="0 0 64 64" fill="none">
             <path d="M32 10l6.5 13.2L53 25.3l-10.5 10.2 2.5 14.5L32 43.1 19 50l2.5-14.5L11 25.3l14.5-2.1L32 10z" fill="#38BDF8" stroke="#0284C7" stroke-width="2.5"/>
           </svg>
         </div>
         <div class="class-name">UKG</div>
-        <div class="class-age">5 – 6 Years</div>
+        <div class="class-age">5 – 6 Years • ₹1300/mo</div>
       </div>
     </div>
   </section>
@@ -1435,7 +1697,7 @@
 
     <div class="about-normal-white-body">
       <p>
-        Balvatika Pre School, located in Rajwanshi Nagar, Saharsa, Bihar, is a preschool dedicated to providing young children with a friendly, comfortable and engaging learning environment.
+        Balvatika Pre School, located in Koshi Chowk, Saharsa, Bihar, is a preschool dedicated to providing young children with a friendly, comfortable and engaging learning environment.
       </p>
       <p>
         The school focuses on building a strong foundation for children's early education through fun learning activities, creative experiences and interactive teaching methods. With an emphasis on discipline, confidence, communication skills and overall development, Balvatika Pre School aims to make every child's first learning experience enjoyable and meaningful.
@@ -1550,30 +1812,221 @@
     </div>
   </section>
 
-  <!-- CAMPUS LOCATION & CONTACT -->
-  <section class="location-card" id="campus-location">
-    <div class="loc-header">
-      <h3>Balvatika School, Saharsa</h3>
-      <span class="loc-badge">Open Today</span>
+  <!-- SCHOOL TIMINGS SECTION -->
+  <section class="timings-section" id="timings-section">
+    <div class="timings-header-row">
+      <h3 class="section-script-heading">School Timings</h3>
+      <svg class="right-header-logo" viewBox="0 0 360 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Balvatika Logo">
+        <text x="180" y="62" text-anchor="middle" font-family="'Simply Olive', 'Fredoka', cursive, sans-serif" font-weight="700" font-size="54" letter-spacing="1.5">
+          <tspan fill="#7E22CE">B</tspan><tspan fill="#1E4D4B">A</tspan><tspan fill="#60A5FA">L</tspan><tspan fill="#84CC16">V</tspan><tspan fill="#854D0E">A</tspan><tspan fill="#FACC15">T</tspan><tspan fill="#991B1B">I</tspan><tspan fill="#831843">K</tspan><tspan fill="#1D4ED8">A</tspan>
+        </text>
+        <g transform="translate(14, 70)">
+          <path d="M 10 4 C 2 4, 2 22, 10 22 L 24 22 L 24 4 Z" fill="#F4A3B8" stroke="#1E293B" stroke-width="2"/>
+          <rect x="24" y="4" width="38" height="18" fill="#B0B7C0" stroke="#1E293B" stroke-width="2"/>
+          <rect x="62" y="4" width="198" height="18" fill="#F97316" stroke="#1E293B" stroke-width="2"/>
+          <polygon points="260,4 316,13 260,22" fill="#FEF08A" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+          <polygon points="301,10.6 316,13 301,15.4" fill="#334155"/>
+        </g>
+      </svg>
     </div>
-    <p class="loc-address">
-      Rajwanshi Nagar, Saharsa, Bihar – 852201<br>
-      Timing: Mon – Sat (8:00 AM to 2:00 PM)
-    </p>
-    <div class="loc-btns">
-      <a href="tel:+918252820115" class="btn-outline">Call Office</a>
-      <a href="https://maps.google.com/?q=Rajwanshi+Nagar+Balvatika+School+Saharsa" target="_blank" class="btn-solid">Google Map</a>
+
+    <div class="season-full-stack">
+      <div class="season-full-bleed-banner summer-banner">
+        <div class="season-title-styled">Summer Timings</div>
+        <div class="season-time-value">08 : 00 AM to 12 : 00 PM</div>
+      </div>
+
+      <div class="season-full-bleed-banner winter-banner">
+        <div class="season-title-styled">Winter Timings</div>
+        <div class="season-time-value">08 : 15 AM to 12 : 15 PM</div>
+      </div>
     </div>
   </section>
 
+  <!-- FEE STRUCTURES SECTION: HEADING + LOGO ON WHITE ABOVE IMAGE, ITEMS ON IMAGE -->
+  <section id="fee-structures-section">
+    <div class="fee-top-white-bar">
+      <h3 class="fee-structure-heading">Fee Structures</h3>
+      <svg class="right-header-logo" viewBox="0 0 360 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Balvatika Logo">
+        <text x="180" y="62" text-anchor="middle" font-family="'Simply Olive', 'Fredoka', cursive, sans-serif" font-weight="700" font-size="54" letter-spacing="1.5">
+          <tspan fill="#7E22CE">B</tspan><tspan fill="#1E4D4B">A</tspan><tspan fill="#60A5FA">L</tspan><tspan fill="#84CC16">V</tspan><tspan fill="#854D0E">A</tspan><tspan fill="#FACC15">T</tspan><tspan fill="#991B1B">I</tspan><tspan fill="#831843">K</tspan><tspan fill="#1D4ED8">A</tspan>
+        </text>
+        <g transform="translate(14, 70)">
+          <path d="M 10 4 C 2 4, 2 22, 10 22 L 24 22 L 24 4 Z" fill="#F4A3B8" stroke="#1E293B" stroke-width="2"/>
+          <rect x="24" y="4" width="38" height="18" fill="#B0B7C0" stroke="#1E293B" stroke-width="2"/>
+          <rect x="62" y="4" width="198" height="18" fill="#F97316" stroke="#1E293B" stroke-width="2"/>
+          <polygon points="260,4 316,13 260,22" fill="#FEF08A" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+          <polygon points="301,10.6 316,13 301,15.4" fill="#334155"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="fee-image-items-area">
+      <div class="fee-list-free">
+        <!-- 1. No Admission Fee -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">1.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polyline points="9 12 11 14 15 10"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">No Admission Fee</span>
+        </div>
+
+        <!-- 2. Student Kit -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">2.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+            <line x1="12" y1="22.08" x2="12" y2="12"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">Student Kit</span>
+        </div>
+
+        <!-- 3. T-shirt -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">3.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">T-shirt</span>
+        </div>
+
+        <!-- 4. Short / skirt , Socks -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">4.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3h8l1 6H7l1-6z"/>
+            <path d="M7 9l-2 10h6l1-7 1 7h6L17 9"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">Short / skirt , Socks</span>
+        </div>
+
+        <!-- 5. Belt / Bags -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">5.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 2h6l2 4H7l2-4z"/>
+            <rect x="4" y="6" width="16" height="14" rx="3"/>
+            <path d="M8 11h8"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">Belt / Bags</span>
+        </div>
+
+        <!-- 6. Whole Book Set -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">6.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">Whole Book Set</span>
+        </div>
+
+        <!-- 7. Student Stationery -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">7.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">Student Stationery</span>
+        </div>
+
+        <!-- 8. Sports Dress & Id card -->
+        <div class="fee-item-free">
+          <span class="fee-num-gold">8.</span>
+          <svg class="fee-icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <circle cx="9" cy="11" r="2"/>
+            <path d="M6 16c0-1.5 1.3-2.5 3-2.5s3 1 3 2.5"/>
+            <line x1="14" y1="10" x2="18" y2="10"/>
+            <line x1="14" y1="14" x2="18" y2="14"/>
+          </svg>
+          <span class="fee-pipe-gold">|</span>
+          <span class="fee-label-text">Sports Dress &amp; Id card</span>
+        </div>
+      </div>
+
+      <div class="fee-included-note">
+        In ₹7000 Fee All these things Are included
+      </div>
+    </div>
+  </section>
+
+  <!-- BLUE SECTION: LOGO + CONTACTS + FACILITIES + EMAIL + FOOTER -->
+  <footer class="blue-footer-section" id="blue-footer-section">
+    <div class="blue-section-logo-wrap">
+      <svg viewBox="0 0 360 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Balvatika Logo">
+        <text x="180" y="62" text-anchor="middle" font-family="'Simply Olive', 'Fredoka', cursive, sans-serif" font-weight="700" font-size="54" letter-spacing="1.5">
+          <tspan fill="#C084FC">B</tspan><tspan fill="#5EEAD4">A</tspan><tspan fill="#93C5FD">L</tspan><tspan fill="#BEF264">V</tspan><tspan fill="#FCD34D">A</tspan><tspan fill="#FACC15">T</tspan><tspan fill="#FCA5A5">I</tspan><tspan fill="#F9A8D4">K</tspan><tspan fill="#60A5FA">A</tspan>
+        </text>
+        <g transform="translate(14, 70)">
+          <path d="M 10 4 C 2 4, 2 22, 10 22 L 24 22 L 24 4 Z" fill="#F4A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+          <rect x="24" y="4" width="38" height="18" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/>
+          <rect x="62" y="4" width="198" height="18" fill="#F97316" stroke="#FFFFFF" stroke-width="1.5"/>
+          <polygon points="260,4 316,13 260,22" fill="#FEF08A" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+          <polygon points="301,10.6 316,13 301,15.4" fill="#0F2942"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="blue-sub-heading">Contacts</div>
+
+    <div class="blue-contact-item">
+      <svg class="blue-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <a href="https://wa.me/919296018331?text=Hello%20Balvatika%20School%20Saharsa,%20I%20want%20admission%20details.">WhatsApp: 9296018331</a>
+    </div>
+
+    <div class="blue-contact-item">
+      <svg class="blue-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <a href="tel:+919431654506">Call: 9431654506</a>
+    </div>
+
+    <div class="blue-sub-heading">Facilities</div>
+
+    <div class="blue-facilities-list">
+      <div class="blue-facility-line">• Child Care</div>
+      <div class="blue-facility-line">• Healthy Environment</div>
+      <div class="blue-facility-line">• Playground</div>
+      <div class="blue-facility-line">• Enjoyable Teachers</div>
+    </div>
+
+    <div class="blue-email-line">
+      <svg class="blue-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+      <a href="mailto:abhishekyadav11526@gmail.com">abhishekyadav11526@gmail.com</a>
+    </div>
+
+    <div class="blue-copyright-block">
+      <div>All rights reserved by Balvatika school</div>
+      <div>
+        Powered by <a href="https://narrowofficial.com" target="_blank" rel="noopener noreferrer" class="narrow-link-text">Narrow</a>
+      </div>
+    </div>
+  </footer>
+
   <!-- FLOATING WHATSAPP & CALL BUTTONS -->
   <div class="floating-stack">
-    <a href="https://wa.me/918252820115?text=Hello%20Balvatika%20School%20Saharsa,%20I%20want%20to%20enquire%20about%20admission." class="float-btn" aria-label="WhatsApp">
+    <a href="https://wa.me/919296018331?text=Hello%20Balvatika%20School%20Saharsa,%20I%20want%20to%20enquire%20about%20admission." class="float-btn" aria-label="WhatsApp">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="#25D366">
         <path d="M12.03 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.27 4.91L2 22l5.25-1.38c1.41.77 3.04 1.21 4.78 1.21 5.52 0 10-4.48 10-10s-4.48-10-10-10zm5.83 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.43-.14-.98-.32-1.68-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.35.07.12.07.72-.17 1.4z"/>
       </svg>
     </a>
-    <a href="tel:+918252820115" class="float-btn" aria-label="Call Now">
+    <a href="tel:+919431654506" class="float-btn" aria-label="Call Now">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="#15803D">
         <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
       </svg>
@@ -1589,11 +2042,12 @@
       <span>Home</span>
     </a>
 
-    <a href="#campus-location" class="nav-item">
+    <a href="#fee-structures-section" class="nav-item">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/>
+        <rect x="2" y="5" width="20" height="14" rx="2"/>
+        <line x1="2" y1="10" x2="22" y2="10"/>
       </svg>
-      <span>Campus</span>
+      <span>Fees</span>
     </a>
 
     <a href="#classes-section" class="nav-item">
@@ -1612,7 +2066,7 @@
       <span>About</span>
     </a>
 
-    <a href="tel:+918252820115" class="nav-item">
+    <a href="#blue-footer-section" class="nav-item">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/>
       </svg>
@@ -1620,248 +2074,196 @@
     </a>
   </nav>
 
-  <!-- DYNAMIC CLASS / PLAYGROUND PANEL WITH 1 - 2 - 3 STEPPER -->
-  <div class="modal-overlay" id="dynamicClassModal" onclick="closePanelOnBg(event)">
-    <div class="dynamic-panel-sheet">
-      <div class="panel-top-bar">
-        <h3 class="panel-works-heading" id="panelWorksHeading">See How Playground class works...</h3>
-        <button class="close-modal" onclick="closeDynamicPanel()">×</button>
-      </div>
+  <!-- ALAG APPLY FORM PANEL (Playgroup / Nursery / LKG / UKG) -->
+  <div class="apply-panel-overlay" id="applyClassPanel">
+    <div class="apply-panel-container">
 
-      <!-- Top 3 Icons: 24 x 7 Fan, Water Purify, Handle With Care -->
-      <div class="panel-feature-icons">
-        <div class="panel-feat-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 12c0-3 2-5 4.5-5S21 9 21 12s-2 5-4.5 5c-1.4 0-2.7-.6-3.5-1.5"/>
-            <path d="M12 12c-3 0-5-2-5-4.5S9 3 12 3s5 2 5 4.5c0 1.4-.6 2.7-1.5 3.5"/>
-            <path d="M12 12c0 3-2 5-4.5 5S3 15 3 12s2-5 4.5-5c1.4 0 2.7.6 3.5 1.5"/>
-            <path d="M12 12c3 0 5 2 5 4.5S15 21 12 21s-5-2-5-4.5c0-1.4.6-2.7 1.5-3.5"/>
-            <circle cx="12" cy="12" r="1.5"/>
-          </svg>
-          <span>24 × 7 Fan</span>
+      <!-- 1. SABSE UPAR CLASS PHOTO + USKE UPAR LIKHA "Apply Form To [Class]" -->
+      <div class="apply-hero-banner" id="applyHeroBanner">
+        <div class="apply-banner-top-row">
+          <button type="button" class="apply-back-btn" onclick="closeApplyClassPanel()">← Back</button>
+          <button type="button" class="apply-close-btn" onclick="closeApplyClassPanel()" aria-label="Close">×</button>
         </div>
 
-        <div class="panel-feat-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
-            <path d="M9.5 14.5l1.8 1.8 3.4-3.6"/>
-          </svg>
-          <span>Water Purify</span>
-        </div>
-
-        <div class="panel-feat-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 21s-6-4.35-9-8.5C.8 9.4 2.5 5 6.8 5c2.2 0 3.9 1.2 5.2 2.7C13.3 6.2 15 5 17.2 5c4.3 0 6 4.4 3.8 7.5-3 4.15-9 8.5-9 8.5z"/>
-          </svg>
-          <span>Handle With Care</span>
+        <div class="apply-banner-heading-box">
+          <span class="apply-banner-kicker">Admissions 2026–27</span>
+          <h2 class="apply-banner-title" id="applyBannerTitle">Apply Form To Playgroup</h2>
+          <p class="apply-banner-sub" id="applyBannerSub">Age Group: 2 – 3 Years • ₹1000 / month • Balvatika Pre School, Saharsa</p>
         </div>
       </div>
 
-      <!-- Class Background Image -->
-      <div class="panel-class-bg-banner" id="panelClassBgBanner">
-        <span class="panel-banner-caption" id="panelBannerCaption">Playground Class • Age 2–3 Years</span>
+      <!-- 2. PHOTO KE NICHE BALVATIKA SCHOOL KA LOGO -->
+      <div class="apply-logo-section">
+        <svg viewBox="0 0 360 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Balvatika Logo">
+          <text x="180" y="62" text-anchor="middle" font-family="'Simply Olive', 'Fredoka', cursive, sans-serif" font-weight="700" font-size="54" letter-spacing="1.5">
+            <tspan class="logo-letter-bounce" fill="#7E22CE">B</tspan><tspan class="logo-letter-bounce" fill="#1E4D4B">A</tspan><tspan class="logo-letter-bounce" fill="#60A5FA">L</tspan><tspan class="logo-letter-bounce" fill="#84CC16">V</tspan><tspan class="logo-letter-bounce" fill="#854D0E">A</tspan><tspan class="logo-letter-bounce" fill="#FACC15">T</tspan><tspan class="logo-letter-bounce" fill="#991B1B">I</tspan><tspan class="logo-letter-bounce" fill="#831843">K</tspan><tspan class="logo-letter-bounce" fill="#1D4ED8">A</tspan>
+          </text>
+
+          <g transform="translate(14, 70)">
+            <path d="M 10 4 C 2 4, 2 22, 10 22 L 24 22 L 24 4 Z" fill="#F4A3B8" stroke="#1E293B" stroke-width="2"/>
+            <rect x="24" y="4" width="38" height="18" fill="#B0B7C0" stroke="#1E293B" stroke-width="2"/>
+            <line x1="31" y1="4" x2="31" y2="22" stroke="#475569" stroke-width="1.5"/>
+            <line x1="55" y1="4" x2="55" y2="22" stroke="#475569" stroke-width="1.5"/>
+            <rect x="62" y="4" width="198" height="18" fill="#F97316" stroke="#1E293B" stroke-width="2"/>
+            <line x1="62" y1="10" x2="260" y2="10" stroke="#EA580C" stroke-width="1.5"/>
+            <line x1="62" y1="16" x2="260" y2="16" stroke="#C2410C" stroke-width="1.5"/>
+            <polygon points="260,4 316,13 260,22" fill="#FEF08A" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+            <polygon points="301,10.6 316,13 301,15.4" fill="#334155"/>
+          </g>
+        </svg>
+        <span class="apply-logo-caption">Balvatika Pre School • Koshi Chowk, Saharsa</span>
       </div>
 
-      <!-- Stepper 1 — 2 — 3 -->
-      <div class="stepper-row" aria-label="Enquiry Steps">
-        <div class="step-circle active" id="stepCircle1">1</div>
-        <div class="step-connector" id="stepConn1"></div>
-        <div class="step-circle" id="stepCircle2">2</div>
-        <div class="step-connector" id="stepConn2"></div>
-        <div class="step-circle" id="stepCircle3">3</div>
+      <!-- 3. LOGO KE NICHE ADMISSION FORM WITH CLASS PRICING -->
+      <div class="apply-form-body">
+        <form class="apply-form-card" id="classAdmissionForm" onsubmit="submitClassApplyForm(event)">
+          <div class="apply-form-section-title" id="applyFormSectionTitle">Playgroup Admission Application Form</div>
+
+          <div class="class-monthly-fee-banner">
+            <span>Monthly Tuition Fee:</span>
+            <span id="applyClassPricingText">₹1000 / month</span>
+          </div>
+
+          <div class="form-field-group">
+            <label for="childNameInput">Child's Full Name *</label>
+            <input type="text" id="childNameInput" class="form-input" placeholder="Enter child's full name" required />
+          </div>
+
+          <div class="form-field-group">
+            <label for="childAgeInput">Child's Age / Date of Birth *</label>
+            <input type="text" id="childAgeInput" class="form-input" placeholder="e.g., 2.5 Years or 15/06/2024" required />
+          </div>
+
+          <div class="form-field-group">
+            <label for="parentNameInput">Parent / Guardian Name *</label>
+            <input type="text" id="parentNameInput" class="form-input" placeholder="Enter father's or mother's name" required />
+          </div>
+
+          <div class="form-field-group">
+            <label for="parentNumberInput">Mobile Number (WhatsApp) *</label>
+            <input type="tel" id="parentNumberInput" class="form-input" placeholder="Enter 10-digit mobile number" required />
+          </div>
+
+          <div class="form-field-group">
+            <label for="parentEmailInput">Email Address (Optional)</label>
+            <input type="email" id="parentEmailInput" class="form-input" placeholder="Enter email address" />
+          </div>
+
+          <div class="form-field-group">
+            <label for="parentAddressInput">Address / Locality in Saharsa *</label>
+            <input type="text" id="parentAddressInput" class="form-input" placeholder="e.g., Koshi Chowk, Gangjala, Naya Bazar..." required />
+          </div>
+
+          <div class="form-field-group">
+            <label for="meetingDateInput">Preferred School Visit Date (Optional)</label>
+            <input type="date" id="meetingDateInput" class="form-input" />
+          </div>
+
+          <!-- 4. FORM KE NICHE SUBMIT NOW BUTTON (DARK BLUE RECTANGLE + YELLOW) -->
+          <button type="submit" class="submit-now-btn">
+            <span>Submit Now</span>
+            <span class="submit-now-badge">FREE REG.</span>
+          </button>
+        </form>
       </div>
 
-      <!-- STEP 1: Schedule a meet with Principal -->
-      <div class="step-card-box" id="stepBox1">
-        <div class="step-heading">Schedule a meet with Principal</div>
+      <!-- 5. SABSE NICHE ALL RIGHTS RESERVED BALVATIKA SCHOOL -->
+      <footer class="apply-panel-footer">
+        © 2026 <span>All Rights Reserved Balvatika School</span>, Saharsa
+      </footer>
 
-        <div class="form-field-group">
-          <label for="parentNameInput">Name</label>
-          <input type="text" id="parentNameInput" class="form-input" placeholder="Enter parent/guardian name" />
-        </div>
-
-        <div class="form-field-group">
-          <label for="parentNumberInput">Number</label>
-          <input type="tel" id="parentNumberInput" class="form-input" placeholder="Enter 10-digit mobile number" />
-        </div>
-
-        <div class="form-field-group">
-          <label for="parentEmailInput">Email</label>
-          <input type="email" id="parentEmailInput" class="form-input" placeholder="Enter email address" />
-        </div>
-
-        <div class="form-field-group">
-          <label for="meetingDateInput">Meeting Date</label>
-          <input type="date" id="meetingDateInput" class="form-input" />
-        </div>
-
-        <div class="panel-btn-row">
-          <button type="button" class="panel-btn-primary" onclick="goToStep(2)">Next →</button>
-        </div>
-      </div>
-
-      <!-- STEP 2: Child Details -->
-      <div class="step-card-box" id="stepBox2" style="display:none;">
-        <div class="step-heading">Child Details</div>
-
-        <div class="form-field-group">
-          <label for="childNameInput">Child Name</label>
-          <input type="text" id="childNameInput" class="form-input" placeholder="Enter child's full name" />
-        </div>
-
-        <div class="form-field-group">
-          <label for="birthCertInput">Child Birth Certificate (Optional)</label>
-          <input type="file" id="birthCertInput" class="form-input" accept="image/*,.pdf" />
-        </div>
-
-        <div class="form-field-group">
-          <label for="childAgeInput">Child Age</label>
-          <input type="text" id="childAgeInput" class="form-input" placeholder="e.g., 2.5 Years" />
-        </div>
-
-        <div class="panel-btn-row">
-          <button type="button" class="panel-btn-secondary" onclick="goToStep(1)">← Back</button>
-          <button type="button" class="panel-btn-primary" onclick="goToStep(3)">Next →</button>
-        </div>
-      </div>
-
-      <!-- STEP 3: Send Enquiry To Principal -->
-      <div class="step-card-box" id="stepBox3" style="display:none;">
-        <div class="step-heading">Send Enquiry To Principal</div>
-
-        <div class="summary-preview-box" id="enquirySummaryBox"></div>
-
-        <div class="panel-btn-row">
-          <button type="button" class="panel-btn-secondary" onclick="goToStep(2)">← Back</button>
-          <button type="button" class="panel-btn-wa" onclick="sendEnquiryToPrincipal()">Send Enquiry To Principal</button>
-        </div>
-      </div>
     </div>
   </div>
 
   <script>
-    const SCHOOL_WA = "918252820115";
+    const SCHOOL_WA = "919296018331";
     let activeClassKey = "playgroup";
 
-    const panelClassInfo = {
+    const classApplyConfigs = {
       playgroup: {
-        title: "See How Playground class works...",
-        caption: "Playground Class • Age 2–3 Years",
+        name: "Playgroup",
+        monthlyFee: "₹1000 / month",
+        bannerTitle: "Apply Form To Playgroup",
+        bannerSub: "Age Group: 2 – 3 Years • ₹1000 / month • Balvatika Pre School, Saharsa",
+        formHeading: "Playgroup Admission Application Form",
+        agePlaceholder: "e.g., 2.5 Years",
         imageUrl: "https://plain-apac-prod-public.komododecks.com/202612/02/FW9YMk9gXLM258zpJZeG/image.png"
       },
       nursery: {
-        title: "See How Nursery class works...",
-        caption: "Nursery Class • Age 3–4 Years",
+        name: "Nursery",
+        monthlyFee: "₹1100 / month",
+        bannerTitle: "Apply Form To Nursery",
+        bannerSub: "Age Group: 3 – 4 Years • ₹1100 / month • Balvatika Pre School, Saharsa",
+        formHeading: "Nursery Admission Application Form",
+        agePlaceholder: "e.g., 3.5 Years",
         imageUrl: "https://plain-apac-prod-public.komododecks.com/202612/02/lTQWKLqks6Gaac5858i4/image.png"
       },
       lkg: {
-        title: "See How LKG class works...",
-        caption: "LKG Class • Age 4–5 Years",
+        name: "LKG",
+        monthlyFee: "₹1200 / month",
+        bannerTitle: "Apply Form To LKG",
+        bannerSub: "Age Group: 4 – 5 Years • ₹1200 / month • Balvatika Pre School, Saharsa",
+        formHeading: "LKG Admission Application Form",
+        agePlaceholder: "e.g., 4.5 Years",
         imageUrl: "https://plain-apac-prod-public.komododecks.com/202612/02/Gb1bClKGbypGSz6c37BL/image.jpg"
       },
       ukg: {
-        title: "See How UKG class works...",
-        caption: "UKG Class • Age 5–6 Years",
+        name: "UKG",
+        monthlyFee: "₹1300 / month",
+        bannerTitle: "Apply Form To UKG",
+        bannerSub: "Age Group: 5 – 6 Years • ₹1300 / month • Balvatika Pre School, Saharsa",
+        formHeading: "UKG Admission Application Form",
+        agePlaceholder: "e.g., 5.5 Years",
         imageUrl: "https://plain-apac-prod-public.komododecks.com/202612/02/rLYRVcjIwBkcsW9KSum9/image.jpg"
       }
     };
 
-    function openDynamicClassPanel(key) {
+    function openApplyClassPanel(key) {
       activeClassKey = key;
-      const info = panelClassInfo[key] || panelClassInfo.playgroup;
+      const cfg = classApplyConfigs[key] || classApplyConfigs.playgroup;
 
-      document.getElementById("panelWorksHeading").innerText = info.title;
-      document.getElementById("panelBannerCaption").innerText = info.caption;
-      document.getElementById("panelClassBgBanner").style.backgroundImage = `url('${info.imageUrl}')`;
+      document.getElementById("applyHeroBanner").style.backgroundImage = `url('${cfg.imageUrl}')`;
+      document.getElementById("applyBannerTitle").innerText = cfg.bannerTitle;
+      document.getElementById("applyBannerSub").innerText = cfg.bannerSub;
+      document.getElementById("applyFormSectionTitle").innerText = cfg.formHeading;
+      document.getElementById("applyClassPricingText").innerText = cfg.monthlyFee;
+      document.getElementById("childAgeInput").placeholder = cfg.agePlaceholder;
 
-      goToStep(1);
-      document.getElementById("dynamicClassModal").classList.add("open");
+      const panel = document.getElementById("applyClassPanel");
+      panel.classList.add("open");
+      panel.scrollTop = 0;
+      document.body.style.overflow = "hidden";
     }
 
-    function closeDynamicPanel() {
-      document.getElementById("dynamicClassModal").classList.remove("open");
+    function closeApplyClassPanel() {
+      document.getElementById("applyClassPanel").classList.remove("open");
+      document.body.style.overflow = "";
     }
 
-    function closePanelOnBg(e) {
-      if (e.target.id === "dynamicClassModal") closeDynamicPanel();
-    }
+    function submitClassApplyForm(e) {
+      e.preventDefault();
+      const cfg = classApplyConfigs[activeClassKey] || classApplyConfigs.playgroup;
 
-    function goToStep(stepNum) {
-      document.getElementById("stepBox1").style.display = stepNum === 1 ? "block" : "none";
-      document.getElementById("stepBox2").style.display = stepNum === 2 ? "block" : "none";
-      document.getElementById("stepBox3").style.display = stepNum === 3 ? "block" : "none";
-
-      const c1 = document.getElementById("stepCircle1");
-      const c2 = document.getElementById("stepCircle2");
-      const c3 = document.getElementById("stepCircle3");
-      const conn1 = document.getElementById("stepConn1");
-      const conn2 = document.getElementById("stepConn2");
-
-      [c1, c2, c3].forEach(c => c.classList.remove("active", "done"));
-      [conn1, conn2].forEach(conn => conn.classList.remove("active"));
-
-      if (stepNum === 1) {
-        c1.classList.add("active");
-      } else if (stepNum === 2) {
-        c1.classList.add("done");
-        c2.classList.add("active");
-        conn1.classList.add("active");
-      } else if (stepNum === 3) {
-        c1.classList.add("done");
-        c2.classList.add("done");
-        c3.classList.add("active");
-        conn1.classList.add("active");
-        conn2.classList.add("active");
-        renderSummaryBox();
-      }
-    }
-
-    function renderSummaryBox() {
-      const info = panelClassInfo[activeClassKey] || panelClassInfo.playgroup;
-      const pName = document.getElementById("parentNameInput").value.trim() || "Not provided";
-      const pNumber = document.getElementById("parentNumberInput").value.trim() || "Not provided";
+      const cName = document.getElementById("childNameInput").value.trim();
+      const cAge = document.getElementById("childAgeInput").value.trim();
+      const pName = document.getElementById("parentNameInput").value.trim();
+      const pNumber = document.getElementById("parentNumberInput").value.trim();
       const pEmail = document.getElementById("parentEmailInput").value.trim() || "Not provided";
+      const pAddress = document.getElementById("parentAddressInput").value.trim();
       const mDate = document.getElementById("meetingDateInput").value || "Not selected";
-      const cName = document.getElementById("childNameInput").value.trim() || "Not provided";
-      const cAge = document.getElementById("childAgeInput").value.trim() || "Not provided";
-      const certFile = document.getElementById("birthCertInput").files[0];
-      const certText = certFile ? certFile.name : "Optional / Not attached";
-
-      document.getElementById("enquirySummaryBox").innerHTML = `
-        <strong>Class:</strong> ${info.caption}<br>
-        <strong>Parent Name:</strong> ${pName}<br>
-        <strong>Number:</strong> ${pNumber}<br>
-        <strong>Email:</strong> ${pEmail}<br>
-        <strong>Meeting Date:</strong> ${mDate}<br>
-        <strong>Child Name:</strong> ${cName}<br>
-        <strong>Child Age:</strong> ${cAge}<br>
-        <strong>Birth Certificate:</strong> ${certText}
-      `;
-    }
-
-    function sendEnquiryToPrincipal() {
-      const info = panelClassInfo[activeClassKey] || panelClassInfo.playgroup;
-      const pName = document.getElementById("parentNameInput").value.trim() || "Not provided";
-      const pNumber = document.getElementById("parentNumberInput").value.trim() || "Not provided";
-      const pEmail = document.getElementById("parentEmailInput").value.trim() || "Not provided";
-      const mDate = document.getElementById("meetingDateInput").value || "Not selected";
-      const cName = document.getElementById("childNameInput").value.trim() || "Not provided";
-      const cAge = document.getElementById("childAgeInput").value.trim() || "Not provided";
-      const certFile = document.getElementById("birthCertInput").files[0];
-      const certText = certFile ? certFile.name : "Optional / Not attached";
 
       const message =
-        `Namaste Principal (Balvatika Pre School, Saharsa),\n` +
-        `Enquiry for: ${info.caption}\n\n` +
-        `--- Parent Meeting Details ---\n` +
-        `Name: ${pName}\n` +
-        `Number: ${pNumber}\n` +
-        `Email: ${pEmail}\n` +
-        `Meeting Date: ${mDate}\n\n` +
-        `--- Child Details ---\n` +
-        `Child Name: ${cName}\n` +
-        `Child Age: ${cAge}\n` +
-        `Child Birth Certificate (Optional): ${certText}`;
+        `Namaste Balvatika Pre School, Saharsa!\n` +
+        `*${cfg.bannerTitle} (2026-27)*\n\n` +
+        `• *Applied Class:* ${cfg.name}\n` +
+        `• *Monthly Fee:* ${cfg.monthlyFee}\n` +
+        `• *Child Name:* ${cName}\n` +
+        `• *Child Age / DOB:* ${cAge}\n` +
+        `• *Parent Name:* ${pName}\n` +
+        `• *Mobile Number:* ${pNumber}\n` +
+        `• *Email:* ${pEmail}\n` +
+        `• *Address:* ${pAddress}\n` +
+        `• *Preferred Visit Date:* ${mDate}`;
 
       const waUrl = `https://wa.me/${SCHOOL_WA}?text=${encodeURIComponent(message)}`;
       window.open(waUrl, "_blank");
